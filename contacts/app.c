@@ -18,3 +18,8 @@ typedef struct {
 	char note[];
 	char web[];
 } userINFO;
+
+int main(void) {
+	printf("Hello World\n");
+	return 0;
+}
