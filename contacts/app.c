@@ -7,3 +7,14 @@ typedef struct {
 	char name[50];
 	char family[50];
 } user;
+
+typedef struct {
+	int number;
+	int age;
+	char address[];
+	char email[100];
+	char nickname[];
+	char work_info[50]
+	char note[];
+	char web[];
+} userINFO;
