@@ -31,6 +31,8 @@ int main(void) {
 		
 
 		// inputs
+		scanf("%49s", uptr->name);
+		scanf("%49s", uptr->family);
 		
 	
 		return 0;
