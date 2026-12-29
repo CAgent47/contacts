@@ -28,12 +28,16 @@ int main(void) {
 		user *uptr = &User;
 		userINFO UINFO;
 		userINFO *UIptr = &UINFO;
-		
+
 
 		// inputs
-		int Iname = scanf("%49s", &uptr->name);
-		int Ifamily = scanf("%49s", &uptr->family);
+		int Uname = scanf("%49s", &uptr->name);
+		int Ufamily = scanf("%49s", &uptr->family);
+		int Inumber = scanf("%d", &UIptr->number);
+		int Iage = scanf("%d", &UIptr->age);
+		int Iaddress = scanf("%s", &UIptr->address);
+		int Iemail = scanf("%s", &UIptr->email);
+		int Inickname = scanf("%s", &UIptr->nickname);
 		
-	
 		return 0;
 }
