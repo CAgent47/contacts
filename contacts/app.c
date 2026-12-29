@@ -29,4 +29,5 @@ int main(void) {
 		userINFO UINFO;
 		userINFO *UIptr = &UINFO;
 
+		return 0;
 }
