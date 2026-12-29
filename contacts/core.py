@@ -1,9 +1,10 @@
-from pathlib import Path
+import os
 
-File = 'app.c'
-pfile = Path(File)
+# File path
+file = "app.c"
 
-if a.exists():
-    print("Success")
+# Check if the file exists and is a file
+if os.path.isfile(file):
+    print("success")
 else:
-    print("File Not Found")
+    print("Faild")
