@@ -23,7 +23,7 @@ typedef struct {
 
 int main(void) {
 
-		// structs
+		// using structs
 		user User;
 		user *uptr = &User;
 		userINFO UINFO;
