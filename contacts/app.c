@@ -33,10 +33,6 @@ int main(void) {
 		// inputs
 		int Iname = scanf("%49s", &uptr->name);
 		int Ifamily = scanf("%49s", &uptr->family);
-		if (Iname != 1 && Ifamily != 1)	{
-				printf("ERROR: INVALID INPUT!\n");
-				return 1;		
-		}
 		
 	
 		return 0;
