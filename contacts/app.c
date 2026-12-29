@@ -28,6 +28,10 @@ int main(void) {
 		user *uptr = &User;
 		userINFO UINFO;
 		userINFO *UIptr = &UINFO;
+		
 
+		// inputs
+		
+	
 		return 0;
 }
