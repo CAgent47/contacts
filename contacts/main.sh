@@ -1,5 +1,10 @@
 #!/bin/bash
 
+if ! command -v python3 &> /dev/null; then
+    echo "Please Install Python3"
+    exit 1
+fi
+
 exists=$(python3 core.py)
 
 if [[ "$exists" == "success" ]]; then
