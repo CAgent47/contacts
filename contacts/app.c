@@ -9,6 +9,7 @@ typedef struct {
 	char family[50];
 } user;
 
+// user information struct
 typedef struct {
 	int number;
 	int age;
