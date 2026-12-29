@@ -2,4 +2,9 @@
 
 exists=$(python3 core.py)
 
-echo $exists
+if [[ "$exists" == "success" ]]; then
+    gcc app.c -o main
+    ./main
+else
+    echo "ERROR: not such file or directory (app.c)"
+fi
