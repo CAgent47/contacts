@@ -3,6 +3,7 @@
 #include <stdlib.h>
 #include <string.h>
 
+// user name and family
 typedef struct {
 	char name[50];
 	char family[50];
