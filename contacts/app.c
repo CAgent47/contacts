@@ -59,7 +59,7 @@ int main(void) {
 		printf("nickname:\n");
 		results[6] = scanf("%99s", UIptr->nickname);
 		printf("Work Info:\n");
-		results[7] = scanf("%99s", UIptr->work_info);
+		results[7] = scanf("%49s", UIptr->work_info);
 		printf("note:\n");
 		results[8] = scanf("%99s", UIptr->note);
 		printf("web:\n");
