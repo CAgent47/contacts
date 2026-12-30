@@ -72,5 +72,14 @@ int main(void) {
 		}
 
 
+		// create file
+		FILE *fptr;
+		fptr = fopen("contacts.txt", "w");
+		
+		if (fptr == NULL) {
+				printf("can't open file\n");
+				return 1;	
+		}
+
 		return 0;
 }
