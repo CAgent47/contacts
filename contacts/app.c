@@ -55,7 +55,11 @@ int main(void) {
 		results[8] = scanf("%s", &UIptr->note);
 		results[9] = scanf("%s", &UIptr->web);
 
-		
+		for (int i = 0; i < 10; i++) {
+			if(condition4Input(results[i])) {
+				return 1;
+			}
+		}
 		
 		
 		return 0;
