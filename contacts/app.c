@@ -45,25 +45,25 @@ int main(void) {
 		// inputs
 		int results[10];
 		printf("name:\n");
-		results[0] = scanf("%49s", &uptr->name);
+		results[0] = scanf("%49s", uptr->name);
 		printf("family:\n");
-		results[1] = scanf("%49s", &uptr->family);
+		results[1] = scanf("%49s", uptr->family);
 		printf("number:\n");
 		results[2] = scanf("%d", &UIptr->number);
 		printf("age:\n");
 		results[3] = scanf("%d", &UIptr->age);
 		printf("address:\n");
-		results[4] = scanf("%s", &UIptr->address);
+		results[4] = scanf("%99s", UIptr->address);
 		printf("email:\n");
-		results[5] = scanf("%s", &UIptr->email);
+		results[5] = scanf("%99s", UIptr->email);
 		printf("nickname:\n");
-		results[6] = scanf("%s", &UIptr->nickname);
+		results[6] = scanf("%99s", UIptr->nickname);
 		printf("Work Info:\n");
-		results[7] = scanf("%s", &UIptr->work_info);
+		results[7] = scanf("%99s", UIptr->work_info);
 		printf("note:\n");
-		results[8] = scanf("%s", &UIptr->note);
+		results[8] = scanf("%99s", UIptr->note);
 		printf("web:\n");
-		results[9] = scanf("%s", &UIptr->web);
+		results[9] = scanf("%99s", UIptr->web);
 
 		for (int i = 0; i < 10; i++) {
 			if(condition4Input(results[i])) {
