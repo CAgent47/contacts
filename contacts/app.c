@@ -21,7 +21,17 @@ typedef struct {
 		char web[100];
 } userINFO;
 
-void IError() {	printf("Invalid Input!\n"); }
+void IError() {	
+		printf("Invalid Input!\n"); 
+}
+
+int condition4Input(int UserInput) {
+		if (UserInput != 1) {
+			IError()
+			return 1;
+		}
+		return 0;
+}
 
 int main(void) {
 
@@ -33,21 +43,20 @@ int main(void) {
 
 
 		// inputs
-		int Uname = scanf("%49s", &uptr->name);
-		int Ufamily = scanf("%49s", &uptr->family);
-		int Inumber = scanf("%d", &UIptr->number);
-		int Iage = scanf("%d", &UIptr->age);
-		int Iaddress = scanf("%s", &UIptr->address);
-		int Iemail = scanf("%s", &UIptr->email);
-		int Inickname = scanf("%s", &UIptr->nickname);
-		int Iwork_info = scanf("%s", &UIptr->work_info);
-		int Inote = scanf("%s", &UIptr->note);
-		int Iweb = scanf("%s", &UIptr->web);
+		int results[10];
+		results[0] = scanf("%49s", &uptr->name);
+		results[1] = scanf("%49s", &uptr->family);
+		results[2] = scanf("%d", &UIptr->number);
+		results[3] = scanf("%d", &UIptr->age);
+		results[4] = scanf("%s", &UIptr->address);
+		results[5] = scanf("%s", &UIptr->email);
+		results[6] = scanf("%s", &UIptr->nickname);
+		results[7] = scanf("%s", &UIptr->work_info);
+		results[8] = scanf("%s", &UIptr->note);
+		results[9] = scanf("%s", &UIptr->web);
 
-		if (Uname != 1) {
-			IError()
-			return 1;
-		}
+		
+		
 		
 		return 0;
 }
