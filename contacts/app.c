@@ -21,6 +21,8 @@ typedef struct {
 		char web[100];
 } userINFO;
 
+void IError() {	printf("Invalid Input!\n"); }
+
 int main(void) {
 
 		// using structs
@@ -41,6 +43,11 @@ int main(void) {
 		int Iwork_info = scanf("%s", &UIptr->work_info);
 		int Inote = scanf("%s", &UIptr->note);
 		int Iweb = scanf("%s", &UIptr->web);
+
+		if (Uname != 1) {
+			IError()
+			return 1;
+		}
 		
 		return 0;
 }
