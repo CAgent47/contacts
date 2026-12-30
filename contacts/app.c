@@ -38,6 +38,9 @@ int main(void) {
 		int Iaddress = scanf("%s", &UIptr->address);
 		int Iemail = scanf("%s", &UIptr->email);
 		int Inickname = scanf("%s", &UIptr->nickname);
+		int Iwork_info = scanf("%s", &UIptr->work_info);
+		int Inote = scanf("%s", &UIptr->note);
+		int Iweb = scanf("%s", &UIptr->web);
 		
 		return 0;
 }
