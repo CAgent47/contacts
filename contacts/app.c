@@ -27,9 +27,10 @@ void IError() {
 
 int condition4Input(int UserInput) {
 		if (UserInput != 1) {
-			IError()
+			IError();
 			return 1;
 		}
+
 		return 0;
 }
 
