@@ -80,6 +80,7 @@ int main(void) {
 				printf("can't open file\n");
 				return 1;	
 		}
+		
 
 		return 0;
 }
