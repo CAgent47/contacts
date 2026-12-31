@@ -78,7 +78,7 @@ int main(void) {
 
 			// create file
 			FILE *fptr;
-			fptr = fopen("contacts.txt", "w");
+			fptr = fopen("contacts.txt", "a");
 			
 			if (fptr == NULL) {
 					printf("can't open file\n");
@@ -98,6 +98,6 @@ int main(void) {
 			fprintf(fptr, "Note: %s", UIptr->note);
 			fprintf(fptr, "Website: %s", UIptr->web);
 			fprintf(fptr, "=============================================\n");
-		}		
+		}
 		return 0;
 }
