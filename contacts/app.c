@@ -34,6 +34,25 @@ int condition4Input(int UserInput) {
 		return 0;
 }
 
+int word_exists(const char *filename, const char *word) {
+    FILE *fp = fopen(filename, "r");
+    if (fp == NULL) {
+        printf("can't open file\n");
+        return -1;
+    }
+
+    char line[200];
+    while (fgets(line, sizeof(line), fp) != NULL) {
+        if (strstr(line, word) != NULL) {
+            fclose(fp);
+            return 1;
+        }
+    }
+
+    fclose(fp);
+    return 0;
+}
+
 int main(void) {
 
 		// using structs
@@ -98,8 +117,10 @@ int main(void) {
 			fprintf(fptr, "Note: %s\n", UIptr->note);
 			fprintf(fptr, "Website: %s\n", UIptr->web);
 			fprintf(fptr, "=============================================\n");
+
+			fclose(fptr);
 		} else if (section == 2) {
-			printf("comming soon...\n");
+			
 		}
 		
 		return 0;
