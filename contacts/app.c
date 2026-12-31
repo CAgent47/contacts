@@ -43,8 +43,9 @@ int main(void) {
 		userINFO *UIptr = &UINFO;
 
 		int section;
-		printf("1.add\n2.search\nEnter your section print\n");
+		printf("1.add\n2.search\nSelect your Option\n");
 		scanf("%d", &section);
+
 
 		if (section == 1) {		// inputs
 			int results[10];
@@ -83,7 +84,7 @@ int main(void) {
 					printf("can't open file\n");
 					return 1;
 			}
-			
+
 			// Insert Data
 			printf("Inserting Data...\n");
 			fprintf(fptr, "Name: %s", uptr->name);
