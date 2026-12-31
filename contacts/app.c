@@ -120,8 +120,45 @@ int main(void) {
 
 			fclose(fptr);
 		} else if (section == 2) {
-			
-		}
-		
-		return 0;
+				char query[100];
+				printf("Search (name or number):\n");
+				scanf("%99s", query);
+
+				FILE *fp = fopen("contacts.txt", "r");
+				if (fp == NULL) {
+					printf("No contacts file found\n");
+					return 1;
+				}
+
+				char line[200];
+				int found = 0;
+				int print_block = 0;
+
+				while (fgets(line, sizeof(line), fp) != NULL) {
+					if (strstr(line, query) != NULL) {
+						found = 1;
+						fclose(fp);
+						fp = fopen("contacts.txt", "r");
+						print_block = 0;
+						while (fgets(line, sizeof(line), fp) != NULL) {
+							if (strncmp(line, "Name:", 5) == 0 || strncmp(line, "Number:", 7) == 0) {
+								print_block = 1;
+							}
+							if (print_block) {
+								printf("%s", line);
+							}
+							if (strstr(line, "====") != NULL) {
+								print_block = 0;
+								break;
+							}
+						}
+						break;
+					}
+				}
+
+				if (!found) {
+					printf("Not found!\n");
+				}
+
+				fclose(fp);
 }
