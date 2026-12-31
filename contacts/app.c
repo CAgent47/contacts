@@ -1,4 +1,8 @@
 // contact project creator CAgent47
+
+// TODO: fix search system find just name or number
+// TODO: create better db
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
