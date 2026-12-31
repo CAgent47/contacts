@@ -21,7 +21,7 @@ typedef struct {
 		char web[100];
 } userINFO;
 
-void IError() {	
+void IError() {
 		printf("Invalid Input!\n"); 
 }
 
