@@ -99,7 +99,7 @@ int main(void) {
 			fprintf(fptr, "Website: %s\n", UIptr->web);
 			fprintf(fptr, "=============================================\n");
 		} else if (section == 2) {
-			printf("comming soon...");
+			printf("comming soon...\n");
 		}
 		
 		return 0;
