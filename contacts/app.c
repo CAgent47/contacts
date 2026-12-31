@@ -98,6 +98,9 @@ int main(void) {
 			fprintf(fptr, "Note: %s", UIptr->note);
 			fprintf(fptr, "Website: %s", UIptr->web);
 			fprintf(fptr, "=============================================\n");
+		} else if (section == 2) {
+			printf("comming soon...");
 		}
+		
 		return 0;
 }
