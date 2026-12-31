@@ -43,8 +43,9 @@ int main(void) {
 		userINFO *UIptr = &UINFO;
 
 		int section;
-		printf("1.add\n2.search\n");
+		printf("1.add\n2.search\nEnter your section print\n");
 		scanf("%d", &section);
+
 		if (section == 1) {		// inputs
 			int results[10];
 			printf("name:\n");
