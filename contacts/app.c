@@ -87,16 +87,16 @@ int main(void) {
 
 			// Insert Data
 			printf("Inserting Data...\n");
-			fprintf(fptr, "Name: %s", uptr->name);
-			fprintf(fptr, "Family: %s", uptr->family);
-			fprintf(fptr, "Number: %d", UIptr->number);
-			fprintf(fptr, "Age: %d", UIptr->age);
-			fprintf(fptr, "Address: %s", UIptr->address);
-			fprintf(fptr, "Email: %s", UIptr->email);
-			fprintf(fptr, "Nickname: %s", UIptr->nickname);
-			fprintf(fptr, "Work Information: %s", UIptr->work_info);
-			fprintf(fptr, "Note: %s", UIptr->note);
-			fprintf(fptr, "Website: %s", UIptr->web);
+			fprintf(fptr, "Name: %s\n", uptr->name);
+			fprintf(fptr, "Family: %s\n", uptr->family);
+			fprintf(fptr, "Number: %d\n", UIptr->number);
+			fprintf(fptr, "Age: %d\n", UIptr->age);
+			fprintf(fptr, "Address: %s\n", UIptr->address);
+			fprintf(fptr, "Email: %s\n", UIptr->email);
+			fprintf(fptr, "Nickname: %s\n", UIptr->nickname);
+			fprintf(fptr, "Work Information: %s\n", UIptr->work_info);
+			fprintf(fptr, "Note: %s\n", UIptr->note);
+			fprintf(fptr, "Website: %s\n", UIptr->web);
 			fprintf(fptr, "=============================================\n");
 		} else if (section == 2) {
 			printf("comming soon...");
