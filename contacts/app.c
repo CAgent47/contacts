@@ -27,9 +27,10 @@ void IError() {
 
 int condition4Input(int UserInput) {
 		if (UserInput != 1) {
-			IError()
+			IError();
 			return 1;
 		}
+
 		return 0;
 }
 
@@ -41,46 +42,65 @@ int main(void) {
 		userINFO UINFO;
 		userINFO *UIptr = &UINFO;
 
+		int section;
+		printf("1.add\n2.search\nSelect your Option\n");
+		scanf("%d", &section);
 
-		// inputs
-		int results[10];
-		printf("name:\n");
-		results[0] = scanf("%49s", uptr->name);
-		printf("family:\n");
-		results[1] = scanf("%49s", uptr->family);
-		printf("number:\n");
-		results[2] = scanf("%d", &UIptr->number);
-		printf("age:\n");
-		results[3] = scanf("%d", &UIptr->age);
-		printf("address:\n");
-		results[4] = scanf("%99s", UIptr->address);
-		printf("email:\n");
-		results[5] = scanf("%99s", UIptr->email);
-		printf("nickname:\n");
-		results[6] = scanf("%99s", UIptr->nickname);
-		printf("Work Info:\n");
-		results[7] = scanf("%49s", UIptr->work_info);
-		printf("note:\n");
-		results[8] = scanf("%99s", UIptr->note);
-		printf("web:\n");
-		results[9] = scanf("%99s", UIptr->web);
 
-		for (int i = 0; i < 10; i++) {
-			if(condition4Input(results[i])) {
-				return 1;
+		if (section == 1) {		// inputs
+			int results[10];
+			printf("name:\n");
+			results[0] = scanf("%49s", uptr->name);
+			printf("family:\n");
+			results[1] = scanf("%49s", uptr->family);
+			printf("number:\n");
+			results[2] = scanf("%d", &UIptr->number);
+			printf("age:\n");
+			results[3] = scanf("%d", &UIptr->age);
+			printf("address:\n");
+			results[4] = scanf("%99s", UIptr->address);
+			printf("email:\n");
+			results[5] = scanf("%99s", UIptr->email);
+			printf("nickname:\n");
+			results[6] = scanf("%99s", UIptr->nickname);
+			printf("Work Info:\n");
+			results[7] = scanf("%49s", UIptr->work_info);
+			printf("note:\n");
+			results[8] = scanf("%99s", UIptr->note);
+			printf("web:\n");
+			results[9] = scanf("%99s", UIptr->web);
+
+			for (int i = 0; i < 10; i++) {
+				if(condition4Input(results[i])) {	
+					return 1;
+				}
 			}
+
+			// create file
+			FILE *fptr;
+			fptr = fopen("contacts.txt", "a");
+
+			if (fptr == NULL) {
+					printf("can't open file\n");
+					return 1;
+			}
+
+			// Insert Data
+			printf("Inserting Data...\n");
+			fprintf(fptr, "Name: %s", uptr->name);
+			fprintf(fptr, "Family: %s", uptr->family);
+			fprintf(fptr, "Number: %d", UIptr->number);
+			fprintf(fptr, "Age: %d", UIptr->age);
+			fprintf(fptr, "Address: %s", UIptr->address);
+			fprintf(fptr, "Email: %s", UIptr->email);
+			fprintf(fptr, "Nickname: %s", UIptr->nickname);
+			fprintf(fptr, "Work Information: %s", UIptr->work_info);
+			fprintf(fptr, "Note: %s", UIptr->note);
+			fprintf(fptr, "Website: %s", UIptr->web);
+			fprintf(fptr, "=============================================\n");
+		} else if (section == 2) {
+			printf("comming soon...");
 		}
-
-
-		// create file
-		FILE *fptr;
-		fptr = fopen("contacts.txt", "w");
 		
-		if (fptr == NULL) {
-				printf("can't open file\n");
-				return 1;	
-		}
-		
-
 		return 0;
 }
