@@ -67,11 +67,10 @@ int main(void) {
 		results[9] = scanf("%99s", UIptr->web);
 
 		for (int i = 0; i < 10; i++) {
-			if(condition4Input(results[i])) {
+			if(condition4Input(results[i])) {	
 				return 1;
 			}
 		}
-
 
 		// create file
 		FILE *fptr;
@@ -82,6 +81,19 @@ int main(void) {
 				return 1;	
 		}
 		
-
+		// Insert Data
+		printf("Inserting Data...\n");
+		fprintf(fptr, "Name: %s", uptr->name);
+		fprintf(fptr, "Family: %s", uptr->family);
+		fprintf(fptr, "Number: %d", UIptr->number);
+		fprintf(fptr, "Age: %d", UIptr->age);
+		fprintf(fptr, "Address: %s", UIptr->address);
+		fprintf(fptr, "Email: %s", UIptr->email);
+		fprintf(fptr, "Nickname: %s", UIptr->nickname);
+		fprintf(fptr, "Work Information: %s", UIptr->work_info);
+		fprintf(fptr, "Note: %s", UIptr->note);
+		fprintf(fptr, "Website: %s", UIptr->web);
+		fprintf(fptr, "=============================================\n");
+		
 		return 0;
 }
