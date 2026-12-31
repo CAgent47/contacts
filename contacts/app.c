@@ -67,58 +67,58 @@ int main(void) {
 
 
 		if (section == 1) {		// inputs
-			int results[10];
-			printf("name:\n");
-			results[0] = scanf("%49s", uptr->name);
-			printf("family:\n");
-			results[1] = scanf("%49s", uptr->family);
-			printf("number:\n");
-			results[2] = scanf("%d", &UIptr->number);
-			printf("age:\n");
-			results[3] = scanf("%d", &UIptr->age);
-			printf("address:\n");
-			results[4] = scanf("%99s", UIptr->address);
-			printf("email:\n");
-			results[5] = scanf("%99s", UIptr->email);
-			printf("nickname:\n");
-			results[6] = scanf("%99s", UIptr->nickname);
-			printf("Work Info:\n");
-			results[7] = scanf("%49s", UIptr->work_info);
-			printf("note:\n");
-			results[8] = scanf("%99s", UIptr->note);
-			printf("web:\n");
-			results[9] = scanf("%99s", UIptr->web);
+				int results[10];
+				printf("name:\n");
+				results[0] = scanf("%49s", uptr->name);
+				printf("family:\n");
+				results[1] = scanf("%49s", uptr->family);
+				printf("number:\n");
+				results[2] = scanf("%d", &UIptr->number);
+				printf("age:\n");
+				results[3] = scanf("%d", &UIptr->age);
+				printf("address:\n");
+				results[4] = scanf("%99s", UIptr->address);
+				printf("email:\n");
+				results[5] = scanf("%99s", UIptr->email);
+				printf("nickname:\n");
+				results[6] = scanf("%99s", UIptr->nickname);
+				printf("Work Info:\n");
+				results[7] = scanf("%49s", UIptr->work_info);
+				printf("note:\n");
+				results[8] = scanf("%99s", UIptr->note);
+				printf("web:\n");
+				results[9] = scanf("%99s", UIptr->web);
 
-			for (int i = 0; i < 10; i++) {
-				if(condition4Input(results[i])) {	
-					return 1;
+				for (int i = 0; i < 10; i++) {
+					if(condition4Input(results[i])) {	
+						return 1;
+					}
 				}
-			}
 
-			// create file
-			FILE *fptr;
-			fptr = fopen("contacts.txt", "a");
+				// create file
+				FILE *fptr;
+				fptr = fopen("contacts.txt", "a");
 
-			if (fptr == NULL) {
-					printf("can't open file\n");
-					return 1;
-			}
+				if (fptr == NULL) {
+						printf("can't open file\n");
+						return 1;
+				}
 
-			// Insert Data
-			printf("Inserting Data...\n");
-			fprintf(fptr, "Name: %s\n", uptr->name);
-			fprintf(fptr, "Family: %s\n", uptr->family);
-			fprintf(fptr, "Number: %d\n", UIptr->number);
-			fprintf(fptr, "Age: %d\n", UIptr->age);
-			fprintf(fptr, "Address: %s\n", UIptr->address);
-			fprintf(fptr, "Email: %s\n", UIptr->email);
-			fprintf(fptr, "Nickname: %s\n", UIptr->nickname);
-			fprintf(fptr, "Work Information: %s\n", UIptr->work_info);
-			fprintf(fptr, "Note: %s\n", UIptr->note);
-			fprintf(fptr, "Website: %s\n", UIptr->web);
-			fprintf(fptr, "=============================================\n");
+				// Insert Data
+				printf("Inserting Data...\n");
+				fprintf(fptr, "Name: %s\n", uptr->name);
+				fprintf(fptr, "Family: %s\n", uptr->family);
+				fprintf(fptr, "Number: %d\n", UIptr->number);
+				fprintf(fptr, "Age: %d\n", UIptr->age);
+				fprintf(fptr, "Address: %s\n", UIptr->address);
+				fprintf(fptr, "Email: %s\n", UIptr->email);
+				fprintf(fptr, "Nickname: %s\n", UIptr->nickname);
+				fprintf(fptr, "Work Information: %s\n", UIptr->work_info);
+				fprintf(fptr, "Note: %s\n", UIptr->note);
+				fprintf(fptr, "Website: %s\n", UIptr->web);
+				fprintf(fptr, "=============================================\n");
 
-			fclose(fptr);
+				fclose(fptr);
 		} else if (section == 2) {
 				char query[100];
 				printf("Search (name or number):\n");
@@ -161,4 +161,5 @@ int main(void) {
 				}
 
 				fclose(fp);
+		}
 }
